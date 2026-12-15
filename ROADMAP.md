@@ -18,7 +18,7 @@ Rules for every step:
       own order history
 - [x] Risk-score combiner: turns the signals that fired for an order into a single score plus a
       plain-English reason
-- [ ] Mismatched phone/address signal: the same phone number used against several very different
+- [x] Mismatched phone/address signal: the same phone number used against several very different
       addresses, or the same address used by several different phone numbers
 - [ ] Duplicate/burner-number heuristic (placeholder — see note below)
 - [ ] CSV parsing with header auto-detection for an orders file and its own return/refund history
